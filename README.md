@@ -1,3 +1,5 @@
+ClassicStart Bar 0.4.0
+
 
 🪟 Windows Custom Start Menu
 
